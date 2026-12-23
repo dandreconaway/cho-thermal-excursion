@@ -92,7 +92,7 @@ for idx, text in decisions:
 ax.text(box_x, 9.82, "Figure 1. Analysis pipeline, CHO-K1 thermal excursion transcriptomics",
         fontsize=12.4, fontweight="bold", color=INK, va="center")
 ax.text(box_x + 0.05, -0.62,
-        "Outputs: 8 tables and 7 figures in results/, every reported statistic in results/summary.json.\n"
+        "Outputs: 10 tables and 7 figures in results/, every reported statistic in results/summary.json.\n"
         "Environment pinned in environment.yml and requirements.txt; containerised in Dockerfile; seeds fixed.",
         fontsize=9.1, color=ACCENT, va="center")
 

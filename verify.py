@@ -74,6 +74,7 @@ for i in (1, 2):
     check(f"Table {i} cited in text", len(re.findall(rf'Table {i}(?![0-9])', prose)) > 0)
 n_mod = len(list((ROOT / "code").glob("*.py")))
 n_csv = len(list((ROOT / "results/tables").glob("*.csv")))
+n_fig = len(list((ROOT / "results/figures").glob("*.png")))
 check(f"report's module count matches {n_mod}", "Four commented modules" in md and n_mod == 4)
 check(f"report's CSV count matches {n_csv}", "ten CSV tables" in md and n_csv == 10)
 
@@ -131,3 +132,9 @@ print(f"\n{'='*60}\n{len(PASS)} passed, {len(FAIL)} failed")
 if FAIL:
     print("FAILURES:"); [print("  -", f) for f in FAIL]
 sys.exit(1 if FAIL else 0)
+
+# counts baked into the workflow figure's own source (not visible to text checks)
+wf = (ROOT / "code/make_workflow_figure.py").read_text()
+m = re.search(r"Outputs: (\d+) tables and (\d+) figures", wf)
+check("workflow figure's table count matches", bool(m) and int(m.group(1)) == n_csv)
+check("workflow figure's figure count matches", bool(m) and int(m.group(2)) == n_fig)
