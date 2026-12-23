@@ -1,0 +1,4 @@
+condition,n_hsp_tested,n_hsp_significant,median_lfc_hsp,median_lfc_all,max_lfc_hsp
+40C_1h,18,2,0.228,-0.003,1.575
+40C_6h,18,3,0.503,0.001,1.241
+42.5C_1h,18,5,0.642,-0.005,3.745

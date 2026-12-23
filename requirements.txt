@@ -1,0 +1,15 @@
+# Verified environment: these are the exact versions that produced every number in
+# results/summary.json and every figure in results/figures/.
+# Tested on Python 3.13.18 (x86-64). Python 3.12 or newer is REQUIRED:
+# numpy 2.5.3 declares Requires-Python >=3.12, so these pins cannot install on 3.11.
+#
+# Do not downgrade these pins to older "safe-looking" versions: numpy 1.26 and
+# pandas 2.2 have no wheels for Python 3.13 and pip will try to compile pandas
+# from source, which fails against GCC 13.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+pydeseq2==0.7.0

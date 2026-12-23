@@ -1,0 +1,10 @@
+name: cho-thermal-excursion
+# conda supplies only the interpreter; the pinned scientific stack comes from pip,
+# so the conda and pip routes install byte-identical package versions.
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - -r requirements.txt

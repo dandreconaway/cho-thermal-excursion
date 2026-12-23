@@ -1,0 +1,4 @@
+condition,peak_temp_C,hours,cumulative_dose_degC_h,n_significant,n_up,n_down,median_abs_lfc_sig,max_abs_lfc
+40C_1h,40.0,1.0,3.0,11,10,1,1.214,3.127
+40C_6h,40.0,6.0,18.0,59,35,24,1.327,3.302
+42.5C_1h,42.5,1.0,5.5,241,129,112,1.388,8.88

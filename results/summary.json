@@ -1,0 +1,673 @@
+{
+  "dataset": "GEO GSE199531, CHO-K1 (ATCC CCL-61), raw gene counts",
+  "design": {
+    "groups": [
+      "control",
+      "40C_1h",
+      "40C_6h",
+      "42.5C_1h"
+    ],
+    "replicates_per_group": 4,
+    "cumulative_dose_degC_hours": {
+      "40C_1h": 3.0,
+      "40C_6h": 18.0,
+      "42.5C_1h": 5.5
+    }
+  },
+  "thresholds": {
+    "padj": 0.05,
+    "abs_log2FC": 1.0,
+    "min_count": 10
+  },
+  "qc": {
+    "median_pairwise_spearman": 0.9911,
+    "min_pairwise_spearman": 0.9646,
+    "median_within_group_spearman": 0.9969,
+    "genes_before_filter": 20824,
+    "genes_after_filter": 10586
+  },
+  "pca_variance_explained_pct": [
+    45.67,
+    13.1,
+    10.35
+  ],
+  "qc_table": [
+    {
+      "sample": "Ctrl_A1",
+      "library_total_M": 14.0,
+      "genes_detected": 12318,
+      "genes_after_filter": 10586,
+      "size_factor": 1.168,
+      "frac_top100_genes": 0.1909,
+      "condition": "control",
+      "temperature_C": 37.0,
+      "hours": 0.0,
+      "dose_degC_hours": 0.0
+    },
+    {
+      "sample": "Ctrl_B1",
+      "library_total_M": 13.28,
+      "genes_detected": 12254,
+      "genes_after_filter": 10586,
+      "size_factor": 1.121,
+      "frac_top100_genes": 0.1824,
+      "condition": "control",
+      "temperature_C": 37.0,
+      "hours": 0.0,
+      "dose_degC_hours": 0.0
+    },
+    {
+      "sample": "Ctrl_C1",
+      "library_total_M": 11.35,
+      "genes_detected": 12132,
+      "genes_after_filter": 10586,
+      "size_factor": 0.948,
+      "frac_top100_genes": 0.1848,
+      "condition": "control",
+      "temperature_C": 37.0,
+      "hours": 0.0,
+      "dose_degC_hours": 0.0
+    },
+    {
+      "sample": "Ctrl_D1",
+      "library_total_M": 11.58,
+      "genes_detected": 12071,
+      "genes_after_filter": 10586,
+      "size_factor": 0.932,
+      "frac_top100_genes": 0.2216,
+      "condition": "control",
+      "temperature_C": 37.0,
+      "hours": 0.0,
+      "dose_degC_hours": 0.0
+    },
+    {
+      "sample": "40\u00b0C_1h_A2",
+      "library_total_M": 14.67,
+      "genes_detected": 12345,
+      "genes_after_filter": 10586,
+      "size_factor": 1.205,
+      "frac_top100_genes": 0.1963,
+      "condition": "40C_1h",
+      "temperature_C": 40.0,
+      "hours": 1.0,
+      "dose_degC_hours": 3.0
+    },
+    {
+      "sample": "40\u00b0C_1h_B2",
+      "library_total_M": 12.74,
+      "genes_detected": 12166,
+      "genes_after_filter": 10586,
+      "size_factor": 1.067,
+      "frac_top100_genes": 0.1876,
+      "condition": "40C_1h",
+      "temperature_C": 40.0,
+      "hours": 1.0,
+      "dose_degC_hours": 3.0
+    },
+    {
+      "sample": "40\u00b0C_1h_C2",
+      "library_total_M": 12.1,
+      "genes_detected": 12161,
+      "genes_after_filter": 10586,
+      "size_factor": 1.004,
+      "frac_top100_genes": 0.19,
+      "condition": "40C_1h",
+      "temperature_C": 40.0,
+      "hours": 1.0,
+      "dose_degC_hours": 3.0
+    },
+    {
+      "sample": "40\u00b0C_1h_D2",
+      "library_total_M": 12.78,
+      "genes_detected": 12239,
+      "genes_after_filter": 10586,
+      "size_factor": 1.056,
+      "frac_top100_genes": 0.1974,
+      "condition": "40C_1h",
+      "temperature_C": 40.0,
+      "hours": 1.0,
+      "dose_degC_hours": 3.0
+    },
+    {
+      "sample": "40\u00b0C_6h_A3",
+      "library_total_M": 11.15,
+      "genes_detected": 12094,
+      "genes_after_filter": 10586,
+      "size_factor": 0.929,
+      "frac_top100_genes": 0.193,
+      "condition": "40C_6h",
+      "temperature_C": 40.0,
+      "hours": 6.0,
+      "dose_degC_hours": 18.0
+    },
+    {
+      "sample": "40\u00b0C_6h_B3",
+      "library_total_M": 12.7,
+      "genes_detected": 12166,
+      "genes_after_filter": 10586,
+      "size_factor": 1.033,
+      "frac_top100_genes": 0.2076,
+      "condition": "40C_6h",
+      "temperature_C": 40.0,
+      "hours": 6.0,
+      "dose_degC_hours": 18.0
+    },
+    {
+      "sample": "40\u00b0C_6h_C3",
+      "library_total_M": 12.5,
+      "genes_detected": 12211,
+      "genes_after_filter": 10586,
+      "size_factor": 1.038,
+      "frac_top100_genes": 0.1977,
+      "condition": "40C_6h",
+      "temperature_C": 40.0,
+      "hours": 6.0,
+      "dose_degC_hours": 18.0
+    },
+    {
+      "sample": "40\u00b0C_6h_D3",
+      "library_total_M": 12.64,
+      "genes_detected": 12098,
+      "genes_after_filter": 10586,
+      "size_factor": 1.052,
+      "frac_top100_genes": 0.196,
+      "condition": "40C_6h",
+      "temperature_C": 40.0,
+      "hours": 6.0,
+      "dose_degC_hours": 18.0
+    },
+    {
+      "sample": "42.5\u00b0C_1h_A4",
+      "library_total_M": 11.39,
+      "genes_detected": 12417,
+      "genes_after_filter": 10586,
+      "size_factor": 0.907,
+      "frac_top100_genes": 0.2084,
+      "condition": "42.5C_1h",
+      "temperature_C": 42.5,
+      "hours": 1.0,
+      "dose_degC_hours": 5.5
+    },
+    {
+      "sample": "42.5\u00b0C_1h_B4",
+      "library_total_M": 10.5,
+      "genes_detected": 12331,
+      "genes_after_filter": 10586,
+      "size_factor": 0.832,
+      "frac_top100_genes": 0.2114,
+      "condition": "42.5C_1h",
+      "temperature_C": 42.5,
+      "hours": 1.0,
+      "dose_degC_hours": 5.5
+    },
+    {
+      "sample": "42.5\u00b0C_1h_C4",
+      "library_total_M": 10.57,
+      "genes_detected": 12355,
+      "genes_after_filter": 10586,
+      "size_factor": 0.844,
+      "frac_top100_genes": 0.2075,
+      "condition": "42.5C_1h",
+      "temperature_C": 42.5,
+      "hours": 1.0,
+      "dose_degC_hours": 5.5
+    },
+    {
+      "sample": "42.5\u00b0C_1h_D4",
+      "library_total_M": 13.2,
+      "genes_detected": 12573,
+      "genes_after_filter": 10586,
+      "size_factor": 1.039,
+      "frac_top100_genes": 0.2136,
+      "condition": "42.5C_1h",
+      "temperature_C": 42.5,
+      "hours": 1.0,
+      "dose_degC_hours": 5.5
+    }
+  ],
+  "outlier_screen": [
+    {
+      "sample": "Ctrl_A1",
+      "condition": "control",
+      "median_corr_within_group": 0.9973,
+      "median_corr_all": 0.9913,
+      "robust_z": 0.67,
+      "flagged": false
+    },
+    {
+      "sample": "Ctrl_B1",
+      "condition": "control",
+      "median_corr_within_group": 0.9976,
+      "median_corr_all": 0.9918,
+      "robust_z": 1.27,
+      "flagged": false
+    },
+    {
+      "sample": "Ctrl_C1",
+      "condition": "control",
+      "median_corr_within_group": 0.9973,
+      "median_corr_all": 0.9925,
+      "robust_z": 0.67,
+      "flagged": false
+    },
+    {
+      "sample": "Ctrl_D1",
+      "condition": "control",
+      "median_corr_within_group": 0.9754,
+      "median_corr_all": 0.9727,
+      "robust_z": -50.54,
+      "flagged": true
+    },
+    {
+      "sample": "40\u00b0C_1h_A2",
+      "condition": "40C_1h",
+      "median_corr_within_group": 0.9973,
+      "median_corr_all": 0.9931,
+      "robust_z": 0.54,
+      "flagged": false
+    },
+    {
+      "sample": "40\u00b0C_1h_B2",
+      "condition": "40C_1h",
+      "median_corr_within_group": 0.9969,
+      "median_corr_all": 0.9933,
+      "robust_z": -0.39,
+      "flagged": false
+    },
+    {
+      "sample": "40\u00b0C_1h_C2",
+      "condition": "40C_1h",
+      "median_corr_within_group": 0.9972,
+      "median_corr_all": 0.9941,
+      "robust_z": 0.39,
+      "flagged": false
+    },
+    {
+      "sample": "40\u00b0C_1h_D2",
+      "condition": "40C_1h",
+      "median_corr_within_group": 0.9963,
+      "median_corr_all": 0.9945,
+      "robust_z": -1.78,
+      "flagged": false
+    },
+    {
+      "sample": "40\u00b0C_6h_A3",
+      "condition": "40C_6h",
+      "median_corr_within_group": 0.9963,
+      "median_corr_all": 0.9944,
+      "robust_z": -1.66,
+      "flagged": false
+    },
+    {
+      "sample": "40\u00b0C_6h_B3",
+      "condition": "40C_6h",
+      "median_corr_within_group": 0.9961,
+      "median_corr_all": 0.9896,
+      "robust_z": -2.2,
+      "flagged": false
+    },
+    {
+      "sample": "40\u00b0C_6h_C3",
+      "condition": "40C_6h",
+      "median_corr_within_group": 0.997,
+      "median_corr_all": 0.9918,
+      "robust_z": -0.06,
+      "flagged": false
+    },
+    {
+      "sample": "40\u00b0C_6h_D3",
+      "condition": "40C_6h",
+      "median_corr_within_group": 0.9964,
+      "median_corr_all": 0.9925,
+      "robust_z": -1.52,
+      "flagged": false
+    },
+    {
+      "sample": "42.5\u00b0C_1h_A4",
+      "condition": "42.5C_1h",
+      "median_corr_within_group": 0.9972,
+      "median_corr_all": 0.9893,
+      "robust_z": 0.4,
+      "flagged": false
+    },
+    {
+      "sample": "42.5\u00b0C_1h_B4",
+      "condition": "42.5C_1h",
+      "median_corr_within_group": 0.997,
+      "median_corr_all": 0.9857,
+      "robust_z": 0.06,
+      "flagged": false
+    },
+    {
+      "sample": "42.5\u00b0C_1h_C4",
+      "condition": "42.5C_1h",
+      "median_corr_within_group": 0.997,
+      "median_corr_all": 0.9881,
+      "robust_z": 0.06,
+      "flagged": false
+    },
+    {
+      "sample": "42.5\u00b0C_1h_D4",
+      "condition": "42.5C_1h",
+      "median_corr_within_group": 0.9958,
+      "median_corr_all": 0.9844,
+      "robust_z": -2.94,
+      "flagged": false
+    }
+  ],
+  "flagged_outliers": [
+    "Ctrl_D1"
+  ],
+  "sensitivity_outlier_removed": [
+    {
+      "condition": "40C_1h",
+      "n_significant": 10
+    },
+    {
+      "condition": "40C_6h",
+      "n_significant": 68
+    },
+    {
+      "condition": "42.5C_1h",
+      "n_significant": 269
+    }
+  ],
+  "hsp_positive_control": [
+    {
+      "condition": "40C_1h",
+      "n_hsp_tested": 18,
+      "n_hsp_significant": 2,
+      "median_lfc_hsp": 0.228,
+      "median_lfc_all": -0.003,
+      "max_lfc_hsp": 1.575
+    },
+    {
+      "condition": "40C_6h",
+      "n_hsp_tested": 18,
+      "n_hsp_significant": 3,
+      "median_lfc_hsp": 0.503,
+      "median_lfc_all": 0.001,
+      "max_lfc_hsp": 1.241
+    },
+    {
+      "condition": "42.5C_1h",
+      "n_hsp_tested": 18,
+      "n_hsp_significant": 5,
+      "median_lfc_hsp": 0.642,
+      "median_lfc_all": -0.005,
+      "max_lfc_hsp": 3.745
+    }
+  ],
+  "response_magnitude": [
+    {
+      "condition": "40C_1h",
+      "peak_temp_C": 40.0,
+      "hours": 1.0,
+      "cumulative_dose_degC_h": 3.0,
+      "n_significant": 11,
+      "n_up": 10,
+      "n_down": 1,
+      "median_abs_lfc_sig": 1.214,
+      "max_abs_lfc": 3.127
+    },
+    {
+      "condition": "40C_6h",
+      "peak_temp_C": 40.0,
+      "hours": 6.0,
+      "cumulative_dose_degC_h": 18.0,
+      "n_significant": 59,
+      "n_up": 35,
+      "n_down": 24,
+      "median_abs_lfc_sig": 1.327,
+      "max_abs_lfc": 3.302
+    },
+    {
+      "condition": "42.5C_1h",
+      "peak_temp_C": 42.5,
+      "hours": 1.0,
+      "cumulative_dose_degC_h": 5.5,
+      "n_significant": 241,
+      "n_up": 129,
+      "n_down": 112,
+      "median_abs_lfc_sig": 1.388,
+      "max_abs_lfc": 8.88
+    }
+  ],
+  "n_sig_42p5_vs_40C6h": 246,
+  "cross_condition_correlation": {
+    "40C_1h_vs_40C_6h": {
+      "spearman_rho": 0.6168,
+      "p": 0.0,
+      "n": 10586
+    },
+    "40C_1h_vs_42.5C_1h": {
+      "spearman_rho": 0.4751,
+      "p": 0.0,
+      "n": 10586
+    },
+    "40C_6h_vs_42.5C_1h": {
+      "spearman_rho": 0.3307,
+      "p": 1.276165026146592e-268,
+      "n": 10586
+    }
+  },
+  "verdict_driver": "peak temperature",
+  "enrichment": {
+    "40C_1h": [
+      {
+        "Term": "Heat shock response and chaperones",
+        "Overlap": "2/18",
+        "fold_enrichment": 104.81,
+        "Adjusted P-value": 0.0018404779554960374
+      },
+      {
+        "Term": "Unfolded protein response",
+        "Overlap": "0/18",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      },
+      {
+        "Term": "Oxidative stress response",
+        "Overlap": "0/14",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      },
+      {
+        "Term": "Membrane lipid and fatty acid metabolism",
+        "Overlap": "0/19",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      },
+      {
+        "Term": "Cholesterol biosynthesis",
+        "Overlap": "0/15",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      },
+      {
+        "Term": "Regulation of apoptosis",
+        "Overlap": "0/16",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      },
+      {
+        "Term": "Cell cycle and proliferation",
+        "Overlap": "0/22",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      },
+      {
+        "Term": "Cytoplasmic translation and ribosome",
+        "Overlap": "0/11",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      }
+    ],
+    "40C_6h": [
+      {
+        "Term": "Heat shock response and chaperones",
+        "Overlap": "3/18",
+        "fold_enrichment": 32.75,
+        "Adjusted P-value": 0.0011476925338900963
+      },
+      {
+        "Term": "Inflammatory and NF-kB signalling",
+        "Overlap": "1/12",
+        "fold_enrichment": 16.38,
+        "Adjusted P-value": 0.3564937973670409
+      },
+      {
+        "Term": "Unfolded protein response",
+        "Overlap": "0/18",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      },
+      {
+        "Term": "Oxidative stress response",
+        "Overlap": "0/14",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      },
+      {
+        "Term": "Membrane lipid and fatty acid metabolism",
+        "Overlap": "0/19",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      },
+      {
+        "Term": "Cholesterol biosynthesis",
+        "Overlap": "0/15",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      },
+      {
+        "Term": "Regulation of apoptosis",
+        "Overlap": "0/16",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      },
+      {
+        "Term": "Cell cycle and proliferation",
+        "Overlap": "0/22",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      }
+    ],
+    "42.5C_1h": [
+      {
+        "Term": "Heat shock response and chaperones",
+        "Overlap": "5/18",
+        "fold_enrichment": 12.72,
+        "Adjusted P-value": 0.00038585997955477384
+      },
+      {
+        "Term": "Regulation of apoptosis",
+        "Overlap": "3/16",
+        "fold_enrichment": 8.59,
+        "Adjusted P-value": 0.02795451804051626
+      },
+      {
+        "Term": "Unfolded protein response",
+        "Overlap": "2/18",
+        "fold_enrichment": 5.09,
+        "Adjusted P-value": 0.23096187671346022
+      },
+      {
+        "Term": "Inflammatory and NF-kB signalling",
+        "Overlap": "1/12",
+        "fold_enrichment": 3.82,
+        "Adjusted P-value": 0.6986557235813853
+      },
+      {
+        "Term": "Oxidative stress response",
+        "Overlap": "0/14",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      },
+      {
+        "Term": "Membrane lipid and fatty acid metabolism",
+        "Overlap": "0/19",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      },
+      {
+        "Term": "Cholesterol biosynthesis",
+        "Overlap": "0/15",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      },
+      {
+        "Term": "Cell cycle and proliferation",
+        "Overlap": "0/22",
+        "fold_enrichment": 0.0,
+        "Adjusted P-value": 1.0
+      }
+    ]
+  },
+  "classifier_four_way": {
+    "task": "four-way severity",
+    "n_samples": 16,
+    "classes": [
+      "control",
+      "40C_1h",
+      "40C_6h",
+      "42.5C_1h"
+    ],
+    "accuracy": 0.875,
+    "macro_f1": 0.875,
+    "roc_auc": null,
+    "confusion_matrix": [
+      [
+        3,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "permutation_p": 0.000999000999000999,
+    "null_mean_accuracy": 0.1595,
+    "n_permutations": 1000
+  },
+  "classifier_pairwise": {
+    "task": "42.5C_1h vs 40C_6h",
+    "n_samples": 8,
+    "classes": [
+      "40C_6h",
+      "42.5C_1h"
+    ],
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "roc_auc": null,
+    "confusion_matrix": [
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "permutation_p": 0.026973026973026972,
+    "null_mean_accuracy": 0.3608,
+    "n_permutations": 1000
+  }
+}

@@ -1,0 +1,17 @@
+sample,condition,median_corr_within_group,median_corr_all,robust_z,flagged
+Ctrl_A1,control,0.9973,0.9913,0.67,False
+Ctrl_B1,control,0.9976,0.9918,1.27,False
+Ctrl_C1,control,0.9973,0.9925,0.67,False
+Ctrl_D1,control,0.9754,0.9727,-50.54,True
+40°C_1h_A2,40C_1h,0.9973,0.9931,0.54,False
+40°C_1h_B2,40C_1h,0.9969,0.9933,-0.39,False
+40°C_1h_C2,40C_1h,0.9972,0.9941,0.39,False
+40°C_1h_D2,40C_1h,0.9963,0.9945,-1.78,False
+40°C_6h_A3,40C_6h,0.9963,0.9944,-1.66,False
+40°C_6h_B3,40C_6h,0.9961,0.9896,-2.2,False
+40°C_6h_C3,40C_6h,0.997,0.9918,-0.06,False
+40°C_6h_D3,40C_6h,0.9964,0.9925,-1.52,False
+42.5°C_1h_A4,42.5C_1h,0.9972,0.9893,0.4,False
+42.5°C_1h_B4,42.5C_1h,0.997,0.9857,0.06,False
+42.5°C_1h_C4,42.5C_1h,0.997,0.9881,0.06,False
+42.5°C_1h_D4,42.5C_1h,0.9958,0.9844,-2.94,False

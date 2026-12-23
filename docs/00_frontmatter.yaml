@@ -1,0 +1,65 @@
+---
+numbersections: true
+geometry:
+  - margin=1in
+  - headheight=14pt
+fontsize: 12pt
+linestretch: 1.35
+colorlinks: true
+linkcolor: black
+urlcolor: MidnightBlue
+toc: true
+toc-depth: 2
+mainfont: "TeX Gyre Termes"
+sansfont: "TeX Gyre Heros"
+header-includes:
+  - \usepackage{graphicx}
+  - \usepackage{float}
+  - \usepackage{booktabs}
+  - \usepackage{caption}
+  - \usepackage{fancyhdr}
+  - \usepackage{titlesec}
+  - \usepackage{microtype}
+  - \usepackage{etoolbox}
+  - \AtBeginEnvironment{longtable}{\small}
+  - \AtBeginEnvironment{tabular}{\small}
+  - \usepackage[htt]{hyphenat}
+  - \sloppy
+  - \captionsetup{labelformat=empty,font=small,justification=justified,singlelinecheck=false}
+  - \makeatletter\def\fps@figure{H}\def\fps@table{H}\makeatother
+  - \setlength{\parskip}{0.55em}
+  - \setlength{\parindent}{0pt}
+  - \titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.8em}{}
+  - \titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{0.8em}{}
+  - \titlespacing*{\section}{0pt}{1.6em}{0.7em}
+  - \titlespacing*{\subsection}{0pt}{1.2em}{0.5em}
+  - \pagestyle{fancy}
+  - \fancyhf{}
+  - \fancyhead[L]{\small\itshape CHO thermal excursion transcriptomics}
+  - \fancyhead[R]{\small D'Andre Conaway}
+  - \fancyfoot[C]{\small\thepage}
+  - \renewcommand{\headrulewidth}{0.4pt}
+  - \fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+include-before:
+  - |
+    \begin{titlepage}
+    \thispagestyle{empty}
+    \centering
+    \vspace*{5.5cm}
+    {\LARGE\bfseries Peak temperature, not cumulative dose,\\[0.35em]
+    sets the transcriptional response to a thermal\\[0.35em]
+    excursion in CHO-K1 cells\par}
+    \vspace{1.2cm}
+    {\large An end-to-end RNA-seq pipeline applied to GEO series GSE199531\par}
+    \vspace{3.2cm}
+    {\large\bfseries D'Andre Conaway\par}
+    \vspace{0.5cm}
+    {\large RBIF-125: Final Project\par}
+    \vspace{0.3cm}
+    {\large Brandeis University\par}
+    \vfill
+    {\large December 22, 2026\par}
+    \end{titlepage}
+    \clearpage
+    \pagenumbering{roman}
+---
