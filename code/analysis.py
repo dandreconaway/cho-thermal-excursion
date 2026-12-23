@@ -192,7 +192,7 @@ def call_sig(df: pd.DataFrame) -> pd.Series:
     return (df["padj"] < PADJ_CUT) & (df["log2FoldChange"].abs() > LFC_CUT)
 
 
-def plot_volcanoes(results: dict, fname="figure3_volcano.png"):
+def plot_volcanoes(results: dict, fname="figure4_volcano.png"):
     fig, axes = plt.subplots(1, 3, figsize=(15.2, 4.6), dpi=200, sharey=True)
     for ax, cond in zip(axes, CONDITION_ORDER[1:]):
         d = results[cond].dropna(subset=["padj", "log2FoldChange"]).copy()
@@ -217,7 +217,7 @@ def plot_volcanoes(results: dict, fname="figure3_volcano.png"):
     plt.close()
 
 
-def hsp_positive_control(results, ann, vsd, meta, fname="figure4_hsp.png"):
+def hsp_positive_control(results, ann, vsd, meta, fname="figure3_hsp.png"):
     """The pipeline's own sanity check.
 
     A heat experiment that does not induce heat shock genes indicates a broken
@@ -378,7 +378,7 @@ def plot_peak_vs_dose(pvd, fname="figure5_peak_vs_dose.png"):
     plt.close()
 
 
-def plot_enrichment(enr_by_cond, fname="figure6_enrichment.png"):
+def plot_enrichment(enr_by_cond, n_terms=12, fname="figure6_enrichment.png"):
     frames = []
     for cond, df in enr_by_cond.items():
         if df is None or df.empty:
@@ -390,7 +390,7 @@ def plot_enrichment(enr_by_cond, fname="figure6_enrichment.png"):
     allenr = pd.concat(frames)
     allenr.to_csv(TABLES / "table5_enrichment.csv", index=False)
     terms = (allenr.groupby("Term")["Adjusted P-value"].min()
-             .sort_values().head(10).index.tolist())[::-1]
+             .sort_values().head(n_terms).index.tolist())[::-1]
 
     fig, ax = plt.subplots(figsize=(10.2, 0.46 * len(terms) + 1.8), dpi=200)
     for j, cond in enumerate(CONDITION_ORDER[1:]):

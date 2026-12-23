@@ -1,5 +1,5 @@
 Term,set_size_in_universe,n_hits_in_set,expected,fold_enrichment,pvalue,Overlap,genes,Adjusted P-value,condition
-Heat shock response and chaperones,18,2,0.02,104.81,0.00015337316295800313,2/18,DNAJB1;HSPH1,0.0018404779554960374,40C_1h
+Heat shock response and chaperones,18,2,0.02,104.81,0.000153373162958,2/18,DNAJB1;HSPH1,0.001840477955496,40C_1h
 Unfolded protein response,18,0,0.02,0.0,1.0,0/18,,1.0,40C_1h
 Oxidative stress response,14,0,0.01,0.0,1.0,0/14,,1.0,40C_1h
 Membrane lipid and fatty acid metabolism,19,0,0.02,0.0,1.0,0/19,,1.0,40C_1h
@@ -11,8 +11,8 @@ Protein degradation and ubiquitin,15,0,0.02,0.0,1.0,0/15,,1.0,40C_1h
 Autophagy and lysosome,14,0,0.01,0.0,1.0,0/14,,1.0,40C_1h
 DNA damage response,12,0,0.01,0.0,1.0,0/12,,1.0,40C_1h
 Inflammatory and NF-kB signalling,12,0,0.01,0.0,1.0,0/12,,1.0,40C_1h
-Heat shock response and chaperones,18,3,0.09,32.75,9.564104449084135e-05,3/18,HSPA5;HSPB1;HSPH1,0.0011476925338900963,40C_6h
-Inflammatory and NF-kB signalling,12,1,0.06,16.38,0.05941563289450681,1/12,CCL2,0.3564937973670409,40C_6h
+Heat shock response and chaperones,18,3,0.09,32.75,9.564104449084136e-05,3/18,HSPA5;HSPB1;HSPH1,0.00114769253389,40C_6h
+Inflammatory and NF-kB signalling,12,1,0.06,16.38,0.0594156328945068,1/12,CCL2,0.3564937973670409,40C_6h
 Unfolded protein response,18,0,0.09,0.0,1.0,0/18,,1.0,40C_6h
 Oxidative stress response,14,0,0.07,0.0,1.0,0/14,,1.0,40C_6h
 Membrane lipid and fatty acid metabolism,19,0,0.1,0.0,1.0,0/19,,1.0,40C_6h
@@ -23,9 +23,9 @@ Cytoplasmic translation and ribosome,11,0,0.06,0.0,1.0,0/11,,1.0,40C_6h
 Protein degradation and ubiquitin,15,0,0.08,0.0,1.0,0/15,,1.0,40C_6h
 Autophagy and lysosome,14,0,0.07,0.0,1.0,0/14,,1.0,40C_6h
 DNA damage response,12,0,0.06,0.0,1.0,0/12,,1.0,40C_6h
-Heat shock response and chaperones,18,5,0.39,12.72,3.215499829623115e-05,5/18,BAG3;DNAJB1;HSPB1;HSPH1;SERPINH1,0.00038585997955477384,42.5C_1h
-Regulation of apoptosis,16,3,0.35,8.59,0.004659086340086043,3/16,BBC3;GADD45B;MCL1,0.02795451804051626,42.5C_1h
-Unfolded protein response,18,2,0.39,5.09,0.057740469178365054,2/18,ATF3;CHAC1,0.23096187671346022,42.5C_1h
+Heat shock response and chaperones,18,5,0.39,12.72,3.215499829623115e-05,5/18,BAG3;DNAJB1;HSPB1;HSPH1;SERPINH1,0.0003858599795547,42.5C_1h
+Regulation of apoptosis,16,3,0.35,8.59,0.004659086340086,3/16,BBC3;GADD45B;MCL1,0.0279545180405162,42.5C_1h
+Unfolded protein response,18,2,0.39,5.09,0.057740469178365,2/18,ATF3;CHAC1,0.2309618767134602,42.5C_1h
 Inflammatory and NF-kB signalling,12,1,0.26,3.82,0.2328852411937951,1/12,TNFAIP3,0.6986557235813853,42.5C_1h
 Oxidative stress response,14,0,0.31,0.0,1.0,0/14,,1.0,42.5C_1h
 Membrane lipid and fatty acid metabolism,19,0,0.41,0.0,1.0,0/19,,1.0,42.5C_1h
